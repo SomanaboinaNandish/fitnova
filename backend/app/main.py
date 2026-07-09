@@ -12,15 +12,12 @@ app = FastAPI(
     description="AI-powered sales call analysis system"
 )
 
-# CORS
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
-
-        # Replace this with your Vercel URL after deployment
-        "https://fitnova.vercel.app",
+        "https://fitnova-frontend-umber.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
